@@ -1,0 +1,9 @@
+C:\Users\hardz\source\repos\lab15\lab15\obj\Debug\lab15.csproj.AssemblyReference.cache
+C:\Users\hardz\source\repos\lab15\lab15\obj\Debug\lab15.Properties.Resources.resources
+C:\Users\hardz\source\repos\lab15\lab15\obj\Debug\lab15.csproj.GenerateResource.cache
+C:\Users\hardz\source\repos\lab15\lab15\obj\Debug\lab15.csproj.CoreCompileInputs.cache
+C:\Users\hardz\source\repos\lab15\lab15\bin\Debug\lab15.exe.config
+C:\Users\hardz\source\repos\lab15\lab15\bin\Debug\lab15.exe
+C:\Users\hardz\source\repos\lab15\lab15\bin\Debug\lab15.pdb
+C:\Users\hardz\source\repos\lab15\lab15\obj\Debug\lab15.exe
+C:\Users\hardz\source\repos\lab15\lab15\obj\Debug\lab15.pdb
